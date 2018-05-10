@@ -23,3 +23,7 @@ Is not an emulator! RPi0 will have an emulator, but that will be use only for de
  - KICS (Keep It Cheap Stupid), the components (does NOT include RPi0 and its SDCard) to build the board should not cost more than 20€!
  - Small form factor. Because I expect only the proxy chip and the Rpi0 female header (in which we'll stick the rpi0) are the biggest components, I think the board will be quite small.
  - **Optionally** a nice case.
+
+[Milestone 1](https://github.com/bog-dan-ro/ZxR0/milestone/1) tracks all the mandatory hardware goals & research for this project.
+
+[Milestone 2](https://github.com/bog-dan-ro/ZxR0/milestone/2) tracks all the mandatory software goals & research for this project.
