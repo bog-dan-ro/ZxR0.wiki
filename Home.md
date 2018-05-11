@@ -19,8 +19,8 @@ Is not an emulator! RPi0 will have an emulator, but that will be use only for de
 
 ## Goals:
  - Free as in freedom: GPLv3 HW design and SW. The user will have **FULL** access to HW specs, but also to all the software stack (for ZX, RPi0, but also for the proxy chip (CPLDs, MCUs or whatever will will choose to use for that job)). Anyone can study, change and improve any of these (HW and SW) components.
- - KISS (Keep It Simple Stupid), no unnecessary HW components (e.g. no RAM/ROMS chips as long as on RPi0 we have tons of memory).
- - KICS (Keep It Cheap Stupid), the components (does NOT include RPi0 and its SDCard) to build the board should not cost more than 20€!
+ - **KISS** (Keep It Simple Stupid), no unnecessary SW or HW components e.g. no RAM/ROMS chips as long as on RPi0 we have tons of memory.
+ - **KICS** (Keep It Cheap Stupid), the components (does NOT include RPi0 and its SDCard) to build the board should not cost more than 20€!
  - Small form factor. Because I expect only the proxy chip and the Rpi0 female header (in which we'll stick the rpi0) are the biggest components, I think the board will be quite small.
  - **Optionally** a nice case.
 
