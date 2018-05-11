@@ -4,7 +4,7 @@ It will be an RPi0 based expansion for any ZX Spectrum **16K/48K, 128K/+2, +2A/+
 
 ## Motivation:
  - RPi0 is incredibly affordable small yet pretty powerful computer. The [HW](https://www.raspberrypi.org/blog/zero-wh) version is ~11€.
- - use your ZX as a RPi0 terminal. You will be able to configure and control the connected RPi0 from ZX.
+ - use your ZX as a terminal for RPi0 (something like a ssh/telnet client). This means you will be able to easily configure (e.g. setup wifi) and control the connected RPi0 from ZX.
  - get access to internet (if you have the WiFi version).
  - load any games/apps in seconds. These games/apps can be loaded from your local collection but also directly from internet.
  - use any controllers (e.g. an USB keyboard, or gamepads) supported by RPi0 as a replacement for Kempston/Sinclair/Cursor joysticks but also for QAOP or any other keyboard combinations.
@@ -18,7 +18,7 @@ It will be an RPi0 based expansion for any ZX Spectrum **16K/48K, 128K/+2, +2A/+
 Is not an emulator! RPi0 will have an emulator, but that will be use only for debugging. 
 
 ## Goals:
- - Free as in freedom: GPLv3 HW design and SW. The user will have *FULL* access to HW specs, but also to all the software stack (for ZX, RPi0, but also for the proxy chip (CPLDs, MCUs or whatever will will choose to use for that job)). Anyone can study, change and improve any of these (HW and SW) components.
+ - Free as in freedom: GPLv3 HW design and SW. The user will have **FULL** access to HW specs, but also to all the software stack (for ZX, RPi0, but also for the proxy chip (CPLDs, MCUs or whatever will will choose to use for that job)). Anyone can study, change and improve any of these (HW and SW) components.
  - KISS (Keep It Simple Stupid), no unnecessary HW components (e.g. no RAM/ROMS chips as long as on RPi0 we have tons of memory).
  - KICS (Keep It Cheap Stupid), the components (does NOT include RPi0 and its SDCard) to build the board should not cost more than 20€!
  - Small form factor. Because I expect only the proxy chip and the Rpi0 female header (in which we'll stick the rpi0) are the biggest components, I think the board will be quite small.
